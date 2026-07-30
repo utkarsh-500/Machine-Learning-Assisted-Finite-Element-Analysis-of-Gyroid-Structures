@@ -1,0 +1,2 @@
+# Machine-Learning-Assisted-Finite-Element-Analysis-of-Gyroid-Structures
+Generated a dataset of 2,500 simulation records and developed  models using Linear Regression, Decision Tree, Random Forest, and XGBoost for stress prediction. Built end-to-end machine learning pipelines involving data preprocessing, feature engineering, model evaluation, and performance comparison using Python, Pandas, NumPy, and Scikit-learn.
